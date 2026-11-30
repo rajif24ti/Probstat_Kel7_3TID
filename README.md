@@ -24,7 +24,7 @@ Pertanyaan yang dijawab:
 ## Isi Repository
 | File | Keterangan |
 |---|---|
-| `[NAMA_NOTEBOOK_UTAMA].ipynb` | Notebook analisis (Tahap 1–5) |
+| `CodePython_Kel7_KualitasUdaraPekanbaru_UAS.ipynb` | Notebook analisis (Tahap 1–5) |
 | `3TID_07_KualitasUdaraPekanbaru.xlsx` | Dataset (sheet `Data_Bersih`) |
 | `README.md` | Dokumentasi ini |
 
